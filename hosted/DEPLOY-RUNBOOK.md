@@ -8,7 +8,7 @@ The owner's steps to put `hosted/webapp.py` on a public URL. Nothing in this rep
 
 | Choice | Set | What a visitor gets |
 |---|---|---|
-| Keep the $9 gate | leave unset | Free link check only; the sample certificate in `docs/examples/` shows what a certificate looks like |
+| Keep the $9 gate | leave unset | Free link check only; the sample certificate in `cited/docs/examples/` shows what a certificate looks like |
 | Demo lane | `CITED_DEMO_MAX_CLAIMS=6` (or another small number) | A real certificate for a short draft, labelled demo; longer drafts still need a code |
 
 Cost of the demo lane: each demo uses one rate-limit slot (10 per address per 10 minutes by default) and fetches up to N sources from the function. Nothing else bounds it, so keep N small.
@@ -75,7 +75,7 @@ Deploy a preview (push a branch, or Redeploy in the dashboard) and check, in ord
 - [ ] With the demo lane on, the code field offers "a free demo certificate of up to N claims".
 - [ ] A free link check on a short draft returns a table.
 - [ ] A free link check on a draft linking to `http://169.254.169.254/` shows **Refused**.
-- [ ] Demo lane on: paste `docs/examples/sample-draft.md` with no code (set N to at least 6). `/c/{id}` fills in and opens with "Demo certificate". A draft with N+1 claims and no code is refused.
+- [ ] Demo lane on: paste `cited/docs/examples/sample-draft.md` with no code (set N to at least 6). `/c/{id}` fills in and opens with "Demo certificate". A draft with N+1 claims and no code is refused.
 - [ ] A certificate with a test code shows the share and delete links; `/c/{id}` fills in over a few refreshes and has no demo note.
 - [ ] Redeploy, then reload that certificate: it is still there (Supabase storage, not local disk).
 - [ ] Reusing the same code is refused.
