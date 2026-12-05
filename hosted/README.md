@@ -19,7 +19,7 @@ CITED_ACCESS_CODES=try-me python3 hosted/webapp.py
 
 Open http://127.0.0.1:8000. Use `try-me` as the access code for a certificate (each code works once). Certificates are written to `hosted/.data/` (gitignored). Set `PORT` to use another port.
 
-Tests run with the rest of the suite: `python -m pytest tests -v` (the hosted tests are `tests/test_hosted.py`).
+Tests: `python -m pytest tests -v` from the repo root (`tests/test_hosted.py`, `tests/test_recheck.py`). Run `git submodule update --init` first: the app imports cited's engine from `cited/`.
 
 ## Environment variables
 

@@ -21,7 +21,7 @@ import sys
 from pathlib import Path
 from typing import Any
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "skills" / "cited" / "scripts"))
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "cited" / "skills" / "cited" / "scripts"))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from fetcher import Fetcher, utc_now  # noqa: E402

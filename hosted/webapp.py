@@ -43,7 +43,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from typing import Any, Callable
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "skills" / "cited" / "scripts"))
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "cited" / "skills" / "cited" / "scripts"))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from certificate import CSS as BASE_CSS  # noqa: E402

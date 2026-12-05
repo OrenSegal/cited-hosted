@@ -1,0 +1,3 @@
+[submodule "cited"]
+	path = cited
+	url = https://github.com/OrenSegal/cited.git

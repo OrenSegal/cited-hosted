@@ -3,7 +3,7 @@
   "functions": {
     "api/index.py": {
       "maxDuration": 60,
-      "excludeFiles": "{tests/**,evals/**,hosted/.data/**,.claude-plugin/**,commands/**,bin/**}"
+      "excludeFiles": "{tests/**,hosted/.data/**,cited/tests/**,cited/evals/**,cited/bench/**,cited/docs/**,cited/hosted/**,cited/api/**,cited/.claude-plugin/**,cited/commands/**,cited/bin/**}"
     }
   },
   "rewrites": [

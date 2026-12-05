@@ -40,8 +40,8 @@ Settings, from `hosted/README.md` and `vercel.json`:
 
 | Setting | Value |
 |---|---|
-| Repository | `OrenSegal/cited` |
-| Root Directory | blank (the repo root: `api/index.py` imports `skills/cited/scripts/`) |
+| Repository | `OrenSegal/cited-hosted` |
+| Root Directory | blank (the repo root: `api/index.py` imports `cited/skills/cited/scripts/`, from the `cited` git submodule) |
 | Framework preset | Other |
 | Build command | none |
 | Output directory | none |
